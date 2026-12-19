@@ -6,9 +6,9 @@ Deze gratis skill helpt je AI om een dag of week te reconstrueren. Je ziet welke
 
 ## Begin in je eigen AI
 
-Kopieer dit bericht en voeg de link van deze GitHub-pagina toe.
+Kopieer dit bericht naar je AI.
 
-> Gebruik de skill op deze link om mijn uren voor te bereiden. Lees eerst SKILL.md en de twee bestanden in adapters. Help me in het Nederlands met instellen en begin meteen met mijn eerste overzicht. Vraag me welke tools ik gebruik. Laat me weten als je de bestanden niet kunt openen.
+> Gebruik de skill op https://github.com/tosti-creative/agency-hours-skill om mijn uren voor te bereiden. Lees eerst SKILL.md en de twee bestanden in adapters. Help me in het Nederlands met instellen en begin meteen met mijn eerste overzicht. Vraag me welke tools ik gebruik. Laat me weten als je de bestanden niet kunt openen.
 
 **Kan je AI de link niet openen?** Open [SKILL.md](SKILL.md), kopieer de tekst en plak die in de chat met “Gebruik dit voor mijn uren”. Je kunt ook via de groene GitHub-knop **Code → Download ZIP** de bestanden downloaden, uitpakken en de skill en beide bestanden uit de map adapters toevoegen. Met alleen de skill krijg je een voorstel en een kopieerlijst.
 
@@ -49,3 +49,5 @@ Start wanneer je wilt met “Bereid mijn uren van vandaag voor”. Als je AI gep
 | Installatie en planning | Afhankelijk van AI, abonnement en beheerrechten |
 
 [Help testen](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [MIT-licentie](LICENSE)
+
+Een open-source initiatief van [Tosti Creative](https://tosticreative.com) voor de creatieve industrie.
