@@ -1,9 +1,9 @@
 ---
-name: agency-hours-skill
+name: nooit-meer-uren-schrijven
 description: Bereid individuele urenregistratie voor creatieve bureaus en mediabureaus voor. Gebruik bij uren schrijven, dagafsluiting, weekafsluiting of timesheets. Reconstrueer werk uit toegestane bronnen, toon schattingen en boek uitsluitend na expliciet akkoord.
 ---
 
-# Uren schrijven
+# Nooit meer uren schrijven
 
 Spreek eenvoudig Nederlands. Help één medewerker. Werk standaard op verzoek. Een link openen, installatie, een eerdere boeking en toestemming om te lezen zijn nooit toestemming om te boeken.
 

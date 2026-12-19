@@ -1,14 +1,16 @@
-# Agency Hours
+# Nooit meer uren schrijven
 
-**Schrijf je uren in gewoon Nederlands.** Voor designers, strategen, producers, accountmanagers en freelancers die op vrijdag niet meer precies weten wat ze maandag deden.
+**Vrijdagmiddag. Wat deed je dinsdag ook alweer?**
 
-Deze gratis skill helpt je AI om een dag of week te reconstrueren. Je ziet welke tijd geschat is en wat nog ontbreekt. Jij controleert het overzicht en beslist of er geboekt mag worden.
+Laat je AI je werkweek reconstrueren met je zakelijke agenda, mail en projecttools. Jij controleert de schattingen en vult de gaten in. Alleen met jouw akkoord kan de AI via een geschikte koppeling uren boeken.
+
+Een gratis open-source skill voor creatieve bureaus, mediabureaus en freelancers.
 
 ## Begin in je eigen AI
 
 Kopieer dit bericht naar je AI.
 
-> Gebruik de skill op https://github.com/tosti-creative/agency-hours-skill om mijn uren voor te bereiden. Lees eerst SKILL.md en de twee bestanden in adapters. Help me in het Nederlands met instellen en begin meteen met mijn eerste overzicht. Vraag me welke tools ik gebruik. Laat me weten als je de bestanden niet kunt openen.
+> Gebruik de skill op https://github.com/tosti-creative/nooit-meer-uren-schrijven om mijn uren voor te bereiden. Lees eerst SKILL.md en de twee bestanden in adapters. Help me in het Nederlands met instellen en begin meteen met mijn eerste overzicht. Vraag me welke tools ik gebruik. Laat me weten als je de bestanden niet kunt openen.
 
 **Kan je AI de link niet openen?** Open [SKILL.md](SKILL.md), kopieer de tekst en plak die in de chat met “Gebruik dit voor mijn uren”. Je kunt ook via de groene GitHub-knop **Code → Download ZIP** de bestanden downloaden, uitpakken en de skill en beide bestanden uit de map adapters toevoegen. Met alleen de skill krijg je een voorstel en een kopieerlijst.
 
@@ -29,7 +31,7 @@ Kopieer dit bericht naar je AI.
 Vertel in één zin wat je gebruikt, bijvoorbeeld “Outlook, Teams, geen notities, Figma en Simplicate”. Kies zelf de zakelijke bronnen. Houd privégegevens buiten de chat. Een GitHub-link geeft geen toegang tot accounts.
 
 - **ChatGPT** — begin in een chat. Als Projecten met bestanden en instructies beschikbaar zijn, voeg de drie bestanden toe aan een persoonlijk project en zet het startbericht in de projectinstructies met een verwijzing naar de bestanden.
-- **Claude** — gebruik een chat of persoonlijk project. Als je een eigen skill kunt uploaden, gebruik een zip met de map agency-hours-skill en SKILL.md direct daarin. Een GitHub-download kan een extra mapnaam hebben.
+- **Claude** — gebruik een chat of persoonlijk project. Als je een eigen skill kunt uploaden, gebruik een zip met de map nooit-meer-uren-schrijven en SKILL.md direct daarin. Een GitHub-download kan een extra mapnaam hebben.
 - **Gemini** — begin in een chat. Als je een eigen Gem kunt maken, plak de skill in de instructies en voeg de adapters als kennisbestanden toe waar ondersteund.
 - **Cursor en Codex** — open de uitgepakte map en vraag de agent SKILL.md en de adapters te volgen. Gebruik de ingebouwde installatie voor skills als die beschikbaar is.
 
