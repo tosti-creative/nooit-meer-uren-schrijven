@@ -1,0 +1,12 @@
+dag,begin,eind,project,status,declarabel
+ma,09:00,10:00,VEL-01,gemeten,ja
+ma,10:00,11:00,,open,
+ma,11:00,12:00,INT,opgegeven,nee
+di,09:00,10:00,VEL-01,bestaand,ja
+di,10:00,11:30,NOOR-02,schatting,ja
+di,11:30,12:00,,open,
+wo,09:00,10:30,INT,opgegeven,nee
+wo,10:30,12:00,NOOR-02,opgegeven,ja
+do,09:00,12:00,,open,
+vr,09:00,11:00,VEL-01,opgegeven,ja
+vr,11:00,12:00,INT,opgegeven,nee
