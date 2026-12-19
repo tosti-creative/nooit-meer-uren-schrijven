@@ -50,6 +50,13 @@ Alleen een ondubbelzinnig akkoord van deze gebruiker op dit laatste overzicht te
 
 ## Pas na de eerste hulp, optioneel
 
+Vraag na het eerste voorstel één keer of de gebruiker de skill wil bewaren voor nieuwe gesprekken. Wacht bij een open boekingsvraag tot die is afgehandeld. Houd de keuze voor hergebruik gescheiden van toestemming om te lezen of boeken.
+
+- ChatGPT: gebruik waar beschikbaar een persoonlijk Project. Voeg de instructietekst als bestand toe en zet “Gebruik de skill Nooit meer uren schrijven voor mijn urenregistratie” in de projectinstructies.
+- Claude: upload waar beschikbaar de skill-zip als eigen skill en activeer die. Anders kan de instructietekst in een persoonlijk project.
+- Gemini: maak waar beschikbaar een eigen Gem met de instructietekst en sla die op.
+- Controleer in een nieuw gesprek binnen die omgeving of de skill beschikbaar is. Als bewaren niet lukt, laat de gebruiker de tekst lokaal bewaren en opnieuw plakken. Beloof geen automatische toegang tot accounts.
+
 - Bied aan om met afzonderlijke toestemming maximaal vier voorgaande weken eigen uren te analyseren voor projectvoorkeuren, werktypes en schrijfstijl. Historie bewijst nooit werk op een nieuwe dag. Stel ook na correcties alleen bruikbare patronen voor.
 - Bewaar uitsluitend bevestigde voorkeuren in een persoonlijke voorziening die inzage, wijziging en verwijdering ondersteunt. Geen ruwe sporen, geheimen of historie. Anders alleen sessiecontext en desgewenst een kopieerbaar [profiel](PROFIEL.md). Meld eerlijk wat bewaard is.
 - Alleen als het platform planning ondersteunt, bied één keuze aan tussen op verzoek, werkdagen, vrijdag of eigen moment. Standaard op verzoek. Bevestig tijd, tijdzone, periode en toegestane bronnen vóór activering. Controleer of de taak toegang heeft tot dezelfde instructies en veilige filters. Anders hoogstens een afgesproken herinnering. Geplande taken mogen uitsluitend voorbereiden, nooit schrijven. Geen klantdetails in meldingen. Meld alleen bevestigde activering en leg uit hoe te stoppen.

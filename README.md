@@ -8,7 +8,9 @@ Een gratis open-source skill voor creatieve bureaus, mediabureaus en freelancers
 
 ## Begin in je eigen AI
 
-Kopieer dit bericht naar je AI.
+Heb je de knop **Kopieer de skill** op de campagnepagina gebruikt? Plak de volledige tekst in een nieuw gesprek en druk op Enter. Je AI kan dan zonder GitHub beginnen. Een geplakte tekst geldt voor dat gesprek.
+
+Wil je rechtstreeks vanaf GitHub starten en kan je AI deze pagina openen? Kopieer dan dit bericht.
 
 > Gebruik de skill op https://github.com/tosti-creative/nooit-meer-uren-schrijven om mijn uren voor te bereiden. Lees eerst SKILL.md en de twee bestanden in adapters. Help me in het Nederlands met instellen en begin meteen met mijn eerste overzicht. Vraag me welke tools ik gebruik. Laat me weten als je de bestanden niet kunt openen.
 
