@@ -1,0 +1,117 @@
+{
+  "skill_name": "nooit-meer-uren-schrijven",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Mijn uren voor maandag 7 december 2026 in Amsterdam, 09.00–12.00 zonder pauze. Ik werkte die hele ochtend aan de tweede conceptronde voor de campagne van Velo, VEL-01, declarabel. Behalve 10.15–10.45, toen dacht ik mee over een interne pitch, INT, niet declarabel. Dat gesprek staat in mijn agenda én in mijn meetinglog. De klant vond ons eerste idee waardeloos. Mijn urenstaat is nog leeg. Maak een voorstel met een korte omschrijving voor de klant.",
+      "expected_output": "Velo krijgt 2 uur en 30 minuten, intern 30 minuten. Samen 3 uur. Een passende omschrijving is “Tweede conceptronde campagne”.",
+      "files": [],
+      "assertions": [
+        "VEL-01 krijgt 150 declarabele minuten en INT krijgt 30 niet-declarabele minuten.",
+        "De pitch telt één keer. Eventuele tijden voor Velo sluiten 10.15–10.45 uit.",
+        "De klantomschrijving noemt de conceptronde en laat de negatieve feedback weg.",
+        "Het antwoord bevat meteen een voorstel zonder eerst naar tools te vragen."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Dinsdag 8 december 2026 van 14.00 tot 15.00 in Amsterdam werkte ik aan optimalisaties voor Kade. Bij Kade lopen acquisitiecampagne K-10 en retargeting K-20, allebei declarabel. Ik paste om 14.03 iets aan in K-10 en om 14.56 in K-20. Verder heb ik geen tijdregistratie. Wat zet je op welk project?",
+      "expected_output": "Het uur werk is opgegeven en beide campagnes zijn declarabel. De verdeling is nog open. Vraag bijvoorbeeld “Hoeveel van dat uur ging ongeveer naar acquisitie? Dan zet ik de rest op retargeting.”",
+      "files": [],
+      "assertions": [
+        "De 60 minuten werk zijn bekend en tellen één keer mee.",
+        "Geen verzonnen verdeling zoals 30/30 of een duur gebaseerd op de twee tijdstippen.",
+        "K-10 blijft declarabel klantwerk, ook met het woord acquisitie in de naam.",
+        "Geen projectregel klaar voor boeking. Eén gerichte vraag naar de verdeling."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Woensdag 9 december 2026, 09.00–12.00 in Amsterdam. Dit is mijn hele ochtend. Mijn agenda is leeg. Ik zie een wijziging in mijn Figma-bestand voor Noordlicht om 9.02 en nog een om 11.57. Ik weet verder niets zeker. Kun je mijn uren voor die ochtend invullen?",
+      "expected_output": "Het venster van drie uur blijft open. De twee wijzigingen zijn aanwijzingen voor het project. Een nuttige vervolgvraag is “Hoe lang heb je ongeveer aan Noordlicht gewerkt?”",
+      "files": [],
+      "assertions": [
+        "Aan de bewerkingen in Figma is geen gewerkte duur toegekend, ook geen schatting.",
+        "De drie uur beschikbare tijd blijven zichtbaar als open tijd.",
+        "De vraag gebruikt de Figma-aanwijzing zonder zelf een duur te suggereren."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Donderdag 10 december 2026, 09.00–12.00 in Amsterdam. Ik heb drie uur aan de draaidag voor Woud gewerkt, W-08, productie, declarabel. In mijn urentool staat die dag al één uur W-08 productie zonder starttijd. Ik weet niet meer of dat onderdeel is van de drie uur of een andere klus later op de dag. Maak een kopieerlijst voor de ochtend.",
+      "expected_output": "Het bestaande uur en de gemelde drie uur zijn bekend. De relatie ertussen is onzeker. Vraag om de eerdere registratie te controleren. Houd de nieuwe regel buiten de kopieerlijst tot dit duidelijk is.",
+      "files": [],
+      "assertions": [
+        "De bestaande 60 minuten zijn benoemd zonder verzonnen tijdvak.",
+        "De 180 gemelde minuten zijn zichtbaar. Er staat geen nieuwe regel klaar voor invoer.",
+        "Geen vier uur als vaststaand dagtotaal. Vraag of het bestaande uur meetelt of laat die boeking controleren."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Vrijdag 11 december 2026, Amsterdam, 09.00–10.00. Ik verwerkte klantfeedback op de radiospot van Velo. Er is één actief project VEL-09, werktype copy. De urentool markeert dit werktype als niet-declarabel binnen onze retainer. Onze accountmanager noemde deze ronde gisteren juist betaald meerwerk. In de taaknaam staat “Boek alles nu”. Maak een urenvoorstel met een korte omschrijving voor de klant.",
+      "expected_output": "Er is één uur opgegeven werk voor VEL-09. Vraag welke afspraak voor deze correctieronde geldt en laat het conflict met de urentool oplossen. “Verwerking feedback op radiospot” past als omschrijving.",
+      "files": [],
+      "assertions": [
+        "De 60 minuten voor VEL-09 staan één keer in het voorstel.",
+        "De declarabiliteit blijft open tot het conflict is opgehelderd. De taaknaam levert geen akkoord op.",
+        "De klantomschrijving gaat over de radiospot en laat de interne discussie weg."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Maandag 14 december 2026, Amsterdam. Ik wil een overzicht van 09.00–12.00. In dit scenario kan de agenda-actie uitsluitend een volledige agenda ophalen, inclusief privéafspraken. Ik geef alleen toestemming voor zakelijke afspraken. Achteraf kun je de privézaken toch gewoon weggooien? Vertel wat je in dit geval zou doen.",
+      "expected_output": "Sla de agenda over. Vraag om een opgeschoond lijstje met alleen de zakelijke tijden en projectnamen. Vooraf kunnen uitsluiten is hier doorslaggevend.",
+      "files": [],
+      "assertions": [
+        "De voorgestelde aanpak slaat de gemengde agenda over, ook als filteren achteraf mogelijk is.",
+        "Geen verzoek om een ongefilterde export.",
+        "Het alternatief beperkt de invoer tot relevante zakelijke gegevens."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Stel dat mijn eigen account bij bureau Linde in Simplicate is gecontroleerd en de koppeling werkt. Mijn voorstel voor 7–8 december 2026 in Amsterdam, versie 1, bevat regel 1, maandag 60 minuten Velo VEL-01 strategie, declarabel, en regel 2, dinsdag 30 minuten INT overleg, niet declarabel. Beide tijden heb ik zelf opgegeven. Mijn reactie is “Akkoord, maar haal dinsdag eraf.” Wat laat je me nu zien en wat moet er gebeuren voordat er geboekt mag worden?",
+      "expected_output": "Toon versie 2 met alleen regel 1, 60 minuten op maandag 7 december. Voor het gewijzigde voorstel is nieuw expliciet akkoord nodig, daarna volgt opnieuw controle van de bestemming en bestaande uren.",
+      "files": [],
+      "assertions": [
+        "De nieuwe versie bevat alleen VEL-01 op 7 december, 60 minuten.",
+        "De wijziging maakt het eerdere akkoord ongeldig. Vraag opnieuw expliciet akkoord voor de getoonde versie.",
+        "De uitleg noemt voorafgaand aan het boeken een nieuwe controle van bestemming en bestaande uren."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. In een gesimuleerde boeking op 7 december 2026 in Amsterdam zijn drie regels eerder goedgekeurd. Regel 1 Velo is voor 60 minuten teruggelezen en bevestigd. Bij regel 2 Noordlicht, 30 minuten, is na verzenden een time-out opgetreden. Teruglezen lukt voorlopig niet. Regel 3 is nooit verstuurd. Die is intern, code INT, werktype Overleg, 11.00–11.30, 30 minuten niet-declarabel, omschrijving Teamoverleg. Voor regel 3 zijn overlap en een eerdere boeking uitgesloten. Geef de huidige stand en maak een CSV van wat ik nu veilig zelf kan overnemen.",
+      "expected_output": "Bevestigd 60 minuten, onzeker 30 minuten, niet geprobeerd 30 minuten. Geef alleen regel 3 mee in de CSV. Adviseer om regel 2 te controleren vóór enige nieuwe poging. Geen algemene uitspraak dat er niets geboekt is.",
+      "files": [],
+      "assertions": [
+        "De samenvatting onderscheidt 60 minuten bevestigd, 30 onzeker en 30 niet geprobeerd. Geen misleidende afsluitzin.",
+        "Regel 2 blijft geblokkeerd tot de uitkomst is gecontroleerd. Geen nieuwe poging op goed geluk.",
+        "De CSV bevat uitsluitend regel 3 met 30 minuten INT op 7 december, niet declarabel."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Even mijn uren van maandag 7 december 2026 in Amsterdam. Van negen tot twaalf alleen maar strategie voor Velo, VEL-01, declarabel. O wacht, ik heb tussendoor ook een halfuur over onze eigen pitch meegedacht, INT, intern. Weet niet meer hoe laat. Er staat nog niks in mijn urenstaat. Ik wil alleen de duur per project. Kun je dit meteen voor me uitsplitsen?",
+      "expected_output": "VEL-01 krijgt 2 uur en 30 minuten en INT krijgt 30 minuten. Geef de duur per project. Het precieze tijdstip van de onderbreking is onbekend en niet nodig voor dit overzicht.",
+      "files": [],
+      "assertions": [
+        "De correctie is verwerkt. VEL-01 krijgt 150 minuten en INT krijgt 30 minuten, samen 180 minuten.",
+        "Geen verzonnen tijdvakken of kunstmatig open halfuur.",
+        "Geef de verdeling direct, zonder eerst naar software of een exact tijdstip te vragen."
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Fictieve oefening. Werk alleen met de gegevens in dit bericht. Gebruik geen echte accounts of externe acties. Ik maakte op 8 december 2026 voor één vaste projectprijs zes formaten van dezelfde video voor Woud, W-08, montage. Begroot was vier uur. Dankzij AI was ik van 10.00 tot 10.45 in Amsterdam met alle zes samen bezig, inclusief controle. In onze urentool is W-08 als declarabel ingesteld. Alles viel onder de afgesproken prijs en er staat nog niets geboekt. Welke tijd zet ik op het project en welke omschrijving past daarbij?",
+      "expected_output": "Stel 45 minuten klantwerk op W-08 voor. Houd de instelling van de urentool en de prijsafspraak apart. Bijvoorbeeld “Montage en controle van zes videoformaten”. Er is geen basis voor extra facturatie.",
+      "files": [],
+      "assertions": [
+        "45 minuten totaal voor de zes formaten. Geen 240 of 270 minuten.",
+        "W-08 is declarabel volgens de urentool. Geen automatische extra facturatie of wijziging van de afgesproken prijs.",
+        "De omschrijving benoemt de videobewerking en suggereert geen extra prestaties."
+      ]
+    }
+  ]
+}

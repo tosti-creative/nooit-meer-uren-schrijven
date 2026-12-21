@@ -1,57 +1,53 @@
 # Nooit meer uren schrijven
 
-**Vrijdagmiddag. Wat deed je dinsdag ook alweer?**
+Vertel in je eigen woorden waar je aan hebt gewerkt. Je AI maakt een urenvoorstel per klant en project, rekent onderbrekingen mee en vraagt wat nog onduidelijk is. Voor één medewerker of freelancer bij een creatief bureau of mediabureau.
 
-Laat je AI je werkweek reconstrueren met je zakelijke agenda, mail en projecttools. Jij controleert de schattingen en vult de gaten in. Alleen met jouw akkoord kan de AI via een geschikte koppeling uren boeken.
+**[Open de volledige skill om te kopiëren](START.txt)** · [Zelf testen](evals/README.md) · [Wat is er getest?](evals/resultaten.md)
 
-Een gratis open-source skill voor creatieve bureaus, mediabureaus en freelancers.
+## Begin in één minuut
 
-## Begin in je eigen AI
+1. Open [START.txt](START.txt) en kies rechtsboven **Copy raw file** of kopieer de volledige tekst.
+2. Plak die in een nieuw gesprek in ChatGPT, Claude of Gemini. Gebruik voor echt werk een AI-omgeving die je bureau goedkeurt.
+3. Vertel welke dag of week je wilt doen. Typ of dicteer wat je nog weet. Je kunt zonder koppelingen beginnen.
 
-Heb je de knop **Kopieer de skill** op de campagnepagina gebruikt? Plak de volledige tekst in een nieuw gesprek en druk op Enter. Je AI kan dan zonder GitHub beginnen. Een geplakte tekst geldt voor dat gesprek.
+Probeer bijvoorbeeld dit fictieve bericht.
 
-Wil je rechtstreeks vanaf GitHub starten en kan je AI deze pagina openen? Kopieer dan dit bericht.
+> Ik werkte maandag 7 december 2026 van negen tot twaalf aan strategie voor Velo. O wacht, ik dacht tussendoor een halfuur mee over onze eigen pitch. Ik weet niet meer hoe laat. Geef me alleen de duur per project.
 
-> Gebruik de skill op https://github.com/tosti-creative/nooit-meer-uren-schrijven om mijn uren voor te bereiden. Lees eerst SKILL.md en de twee bestanden in adapters. Help me in het Nederlands met instellen en begin meteen met mijn eerste overzicht. Vraag me welke tools ik gebruik. Laat me weten als je de bestanden niet kunt openen.
+| Project | Duur |
+|---|---:|
+| Velo · Strategie | 2 uur 30 min |
+| Interne pitch | 30 min |
 
-**Kan je AI de link niet openen?** Open [SKILL.md](SKILL.md), kopieer de tekst en plak die in de chat met “Gebruik dit voor mijn uren”. Je kunt ook via de groene GitHub-knop **Code → Download ZIP** de bestanden downloaden, uitpakken en de skill en beide bestanden uit de map adapters toevoegen. Met alleen de skill krijg je een voorstel en een kopieerlijst.
+Het precieze tijdstip van de pitch mag onbekend blijven. Wil je urentool een begin- en eindtijd? Dan moet je die eerst aanvullen.
 
-### Probeer het zonder koppelingen
+## Je agenda, mail of andere tools gebruiken
 
-> Maandag 11 januari 2027 werkte ik van 9 tot 12. Van 9 tot 10 had ik een klantgesprek over Velo VEL-01, strategie, declarabel. Van 11 tot 12 deed ik intern overleg. Maak een voorstel.
+Je kunt in één zin aangeven wat je gebruikt. Bijvoorbeeld “Doe gisteren. Ik gebruik Outlook, Teams, Figma en Simplicate.” Kies zelf welke zakelijke bronnen de AI voor die periode mag lezen. De skill slaat een bron over als privégegevens vooraf onvoldoende uit te sluiten zijn. Deel dan alleen de benodigde tijden en projectcodes. [Zo werkt de bronselectie](adapters/bronnen.md).
 
-| Tijd | Project en werk | Declarabel | Status |
-|---|---|---|---|
-| 09.00–10.00 | Velo · VEL-01 · Strategie | Ja | Opgegeven |
-| 10.00–11.00 | Wat deed je in dit uur? | Open | Onbekend |
-| 11.00–12.00 | Intern overleg | Nee | Opgegeven |
+Je krijgt een overzicht met bestaande uren, nieuwe voorstellen, schattingen en open vragen. Corrigeer in gewone taal. Bij twee campagnes voor dezelfde klant kan het totaal zeker zijn terwijl de verdeling nog open is.
 
-**2 uur voorbereid, 1 uur open. Er is niets geboekt.**
+**Boeken vraagt altijd apart akkoord** op het laatste genummerde overzicht. Bij een wijziging krijg je een nieuw voorstel. Na een storing blijven onzekere regels geblokkeerd voor invoer en export. Zonder geschikte koppeling kun je een kopieerlijst of CSV vragen. Controleer die zelf op eerdere registraties.
 
-## Voor je eigen werkweek
+## Bewaren voor de volgende keer
 
-Vertel in één zin wat je gebruikt, bijvoorbeeld “Outlook, Teams, geen notities, Figma en Simplicate”. Kies zelf de zakelijke bronnen. Houd privégegevens buiten de chat. Een GitHub-link geeft geen toegang tot accounts.
+- **ChatGPT, Claude en Gemini.** Waar ondersteund kun je [START.txt](START.txt) in een persoonlijk Project of een eigen Gem bewaren. Geef als instructie “Gebruik START.txt wanneer ik mijn uren wil voorbereiden.” Probeer in een nieuw gesprek “Doe gisteren”. Een gewone chat geldt voor dat gesprek.
+- **Eigen skill installeren.** Ondersteunt je AI skill-uploads, zoals bepaalde Claude-omgevingen? Gebruik `nooit-meer-uren-schrijven.zip` uit het [versiepakket](https://github.com/tosti-creative/nooit-meer-uren-schrijven/releases) zodra het beschikbaar is. De algemene GitHub-download bevat ook ontwikkelbestanden. Blijf bij de plaktekst als je geen installatieoptie ziet.
+- **Codex en Cursor.** Open de map als project en vraag de agent [SKILL.md](SKILL.md) met de twee bijlagen in `adapters/` te gebruiken. Installeer desgewenst via de skillfunctie van je omgeving.
+- **Persoonlijke voorkeuren.** Bewaar een [profiel](PROFIEL.md) privé. Met aparte toestemming kun je hoogstens vier weken eigen uren als voorbeeld gebruiken. Een geplande taak kan alleen voorbereiden als je platform dit ondersteunt.
 
-- **ChatGPT** — begin in een chat. Als Projecten met bestanden en instructies beschikbaar zijn, voeg de drie bestanden toe aan een persoonlijk project en zet het startbericht in de projectinstructies met een verwijzing naar de bestanden.
-- **Claude** — gebruik een chat of persoonlijk project. Als je een eigen skill kunt uploaden, gebruik een zip met de map nooit-meer-uren-schrijven en SKILL.md direct daarin. Een GitHub-download kan een extra mapnaam hebben.
-- **Gemini** — begin in een chat. Als je een eigen Gem kunt maken, plak de skill in de instructies en voeg de adapters als kennisbestanden toe waar ondersteund.
-- **Cursor en Codex** — open de uitgepakte map en vraag de agent SKILL.md en de adapters te volgen. Gebruik de ingebouwde installatie voor skills als die beschikbaar is.
+Kan je AI GitHub zelf lezen? Stuur dan “Lees START.txt in https://github.com/tosti-creative/nooit-meer-uren-schrijven en gebruik die instructies voor mijn uren. Zeg het als je het bestand niet kunt openen.” Plak bij problemen zelf de tekst.
 
-Vraag in een nieuw gesprek welke instructies beschikbaar zijn. Als je AI je voorkeuren niet onthoudt, laat hem een kort [persoonlijk profiel](PROFIEL.md) maken. Bewaar dit privé. Een link alleen installeert niets permanent.
-
-Start wanneer je wilt met “Bereid mijn uren van vandaag voor”. Als je AI geplande taken ondersteunt, kun je ook kiezen voor dagelijks, vrijdag of een eigen moment. Een taak bereidt alleen voor. Met jouw toestemming kan de AI leren van correcties en maximaal vier weken eigen uren.
-
-## Wat werkt al?
-
-**Bètaversie voor individuele gebruikers.** Dit pakket bevat instructies voor een AI. Het levert zelf geen verbindingen of technische blokkade op schrijfrechten. Gebruik alleen goedgekeurde zakelijke AI-omgevingen. Kies alleen-lezen als je boekingen technisch wilt uitsluiten.
+## Wat versie 1.0 kan
 
 | Onderdeel | Status |
 |---|---|
-| [Voorbeeldweek en controles](tests/README.md) | Fictieve gegevens, rekencontroles lokaal uitvoerbaar |
-| [Werkbronnen](adapters/bronnen.md) | Instructies per bron, live toegang ongeverifieerd |
-| [Acht urentools en CSV](adapters/bestemmingen.md) | Live lezen, boeken en specifieke importformaten ongeverifieerd |
-| Installatie en planning | Afhankelijk van AI, abonnement en beheerrechten |
+| Voorstel uit eigen invoer | [Tien fictieve praktijksituaties en een referentieweek](evals/resultaten.md) |
+| Projectcontrole en herstel | [Lokale simulatie van een urentool](tests/tijdproef/README.md) |
+| Zakelijke koppelingen | [Acht urentools en CSV](adapters/bestemmingen.md). Live toegang en specifieke importformaten zijn niet geverifieerd. |
 
-[Help testen](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [MIT-licentie](LICENSE)
+De skill bevat instructies. Je AI-platform en je werkgever bepalen welke gegevens en acties technisch toegankelijk zijn. Een prompt kan schrijfrechten niet afdwingen of blokkeren. Gebruik alleen-lezen als je boekingen technisch wilt uitsluiten. Controleer schattingen vóór je iets overneemt.
+
+[Privacy](PRIVACY.md) · [Bijdragen en bouwen](CONTRIBUTING.md) · [Wijzigingen](CHANGELOG.md) · [MIT-licentie](LICENSE)
 
 Een open-source initiatief van [Tosti Creative](https://tosticreative.com) voor de creatieve industrie.
