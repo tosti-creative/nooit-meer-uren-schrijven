@@ -2,7 +2,7 @@
 
 Vertel in je eigen woorden waar je aan hebt gewerkt. Je AI maakt een urenvoorstel per klant en project, rekent onderbrekingen mee en vraagt wat nog onduidelijk is. Voor één medewerker of freelancer bij een creatief bureau of mediabureau.
 
-**[Open de volledige skill om te kopiëren](START.txt)** · [Zelf testen](evals/README.md) · [Wat is er getest?](evals/resultaten.md)
+**[Open de volledige skill om te kopiëren](START.txt)** · [Zelf testen](evals/README.md) · [Wat is er getest?](evals/schermbediening.md)
 
 ## Begin in één minuut
 
@@ -27,7 +27,17 @@ Je kunt in één zin aangeven wat je gebruikt. Bijvoorbeeld “Doe gisteren. Ik 
 
 Je krijgt een overzicht met bestaande uren, nieuwe voorstellen, schattingen en open vragen. Corrigeer in gewone taal. Bij twee campagnes voor dezelfde klant kan het totaal zeker zijn terwijl de verdeling nog open is.
 
-**Boeken vraagt altijd apart akkoord** op het laatste genummerde overzicht. Bij een wijziging krijg je een nieuw voorstel. Na een storing blijven onzekere regels geblokkeerd voor invoer en export. Zonder geschikte koppeling kun je een kopieerlijst of CSV vragen. Controleer die zelf op eerdere registraties.
+## Kan de AI het ook voor me invoeren?
+
+Ja, als je AI en je urentool dat kunnen en je bureau het toestaat. **Alleen jij geeft akkoord op het laatste genummerde overzicht.** Bij een wijziging krijg je een nieuw voorstel.
+
+1. **Via een koppeling.** De AI controleert of de verbinding met je urentool geschikt is om je eigen uren te lezen, toe te voegen en te controleren.
+2. **Via de website (computer use).** Ontbreekt een geschikte koppeling? Als je AI één tabblad kan bedienen, log je zelf in en open je je eigen urenstaat. Je geeft eerst toestemming om die te bekijken. Pas na jouw aparte akkoord op het voorstel mag de AI de regels invullen. De AI slaat elke regel afzonderlijk op en haalt je urenstaat na elke boeking opnieuw op.
+3. **Zelf overnemen.** Je kunt altijd een kopieerlijst of CSV vragen. Controleer die op eerdere registraties. Dit is ook de uitweg als het formulier tijdens het typen al opslaat of de hele week tegelijk indient.
+
+Je kunt bijvoorbeeld zeggen “Ik gebruik Teamleader zonder koppeling. Kun je via de website helpen? Laat me eerst zien wat je wilt boeken.” De skill zelf geeft je AI geen toegang tot je browser. Deel nooit een wachtwoord of inlogcode.
+
+Bij een storing stopt de AI. Onzekere regels blijven buiten nieuwe invoer en export totdat duidelijk is wat er is opgeslagen. [Lees alle afspraken over boeken](adapters/bestemmingen.md).
 
 ## Bewaren voor de volgende keer
 
@@ -38,12 +48,13 @@ Je krijgt een overzicht met bestaande uren, nieuwe voorstellen, schattingen en o
 
 Kan je AI GitHub zelf lezen? Stuur dan “Lees START.txt in https://github.com/tosti-creative/nooit-meer-uren-schrijven en gebruik die instructies voor mijn uren. Zeg het als je het bestand niet kunt openen.” Plak bij problemen zelf de tekst.
 
-## Wat versie 1.0 kan
+## Wat is er getest?
 
 | Onderdeel | Status |
 |---|---|
-| Voorstel uit eigen invoer | [Tien fictieve praktijksituaties en een referentieweek](evals/resultaten.md) |
+| Voorstel uit eigen invoer | [Tien fictieve praktijksituaties en een referentieweek in 1.0](evals/resultaten.md) |
 | Projectcontrole en herstel | [Lokale simulatie van een urentool](tests/tijdproef/README.md) |
+| Website bedienen | [Schermproef in Chromium en vier aanvullende praktijkvragen in 1.1](evals/schermbediening.md) |
 | Zakelijke koppelingen | [Acht urentools en CSV](adapters/bestemmingen.md). Live toegang en specifieke importformaten zijn niet geverifieerd. |
 
 De skill bevat instructies. Je AI-platform en je werkgever bepalen welke gegevens en acties technisch toegankelijk zijn. Een prompt kan schrijfrechten niet afdwingen of blokkeren. Gebruik alleen-lezen als je boekingen technisch wilt uitsluiten. Controleer schattingen vóór je iets overneemt.

@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 1.1.0
+
+- De skill kan de website van je urentool bedienen (computer use) als er geen geschikte koppeling is. Dit vereist een AI-omgeving met die mogelijkheid en toestemming voor het tabblad met je eigen uren.
+- Inloggen doe je zelf. De AI controleert je bestaande uren, vraagt apart akkoord voor de getoonde regels en leest elke nieuwe regel na het opslaan terug. Bij twijfel stopt de invoer. Onzekere regels blijven ook buiten de export.
+- Vier extra [praktijkvragen](evals/README.md) en een [fictieve urentool](tests/schermproef/README.md) maken de nieuwe route testbaar zonder accounts. Live urentools zijn nog niet getest.
+
 ## 1.0.0
 
 - De skill start met één vraag en verwerkt een complete omschrijving of correctie direct.

@@ -48,6 +48,8 @@ def start_page():
         "Een boeking zonder begintijd", "Meerwerk of retainer?", "Een gemengde agenda",
         "Akkoord met een wijziging", "Een afgebroken boeking", "Een ingesproken correctie",
         "Zes formaten voor een vaste prijs",
+        "Een formulier dat vanzelf opslaat", "Eén regel via de website",
+        "Een verdwenen bevestiging", "Plotseling een ander account",
     ]
     sections = []
     for case, title in zip(cases, titles, strict=True):

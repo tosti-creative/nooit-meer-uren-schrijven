@@ -21,7 +21,7 @@ class EvaluationCases(unittest.TestCase):
     def test_identity_and_numbering(self):
         frontmatter = (ROOT / "SKILL.md").read_text(encoding="utf-8").split("---", 2)[1]
         self.assertRegex(frontmatter, rf"(?m)^name: {re.escape(self.skill_name)}$")
-        self.assertEqual([case["id"] for case in self.cases], list(range(1, 11)))
+        self.assertEqual([case["id"] for case in self.cases], list(range(1, 15)))
 
     def test_self_contained_scenarios(self):
         prompts = set()

@@ -8,7 +8,7 @@ Gebruik alleen op verzoek. Vul samen dit profiel in gewone taal in en laat de ge
 - Mijn bevestigde voorkeuren voor werktypes en omschrijvingen zijn …
 - Ik start op verzoek.
 
-Dit profiel geeft geen toestemming om gegevens te lezen, taken te plannen of uren te boeken. Controleer steeds de actuele toegang. Bewaar alleen goedgekeurde voorkeuren in een persoonlijke voorziening met inzage, wijziging en verwijdering. Geen ruwe sporen, historie of geheimen. Anders alleen sessiecontext en desgewenst een privé te bewaren kopie. Meld wat echt is opgeslagen.
+Dit profiel geeft geen toestemming om gegevens te lezen, het scherm te bedienen, taken te plannen of uren te boeken. Controleer steeds de actuele toegang. Bewaar alleen goedgekeurde voorkeuren in een persoonlijke voorziening met inzage, wijziging en verwijdering. Geen ruwe sporen, historie of geheimen. Anders alleen sessiecontext en desgewenst een privé te bewaren kopie. Meld wat echt is opgeslagen.
 
 **Leren van correcties.** Alleen als de gebruiker wil bewaren, bundel dan na de controle de vraag welke correcties ook voor volgende keren gelden. Analyseer alleen na afzonderlijke toestemming maximaal vier voorgaande weken eigen uren voor werktypes, projectvoorkeuren of schrijfstijl. Toon patronen eerst. Historie bewijst nooit werk of duur op een nieuwe dag.
 

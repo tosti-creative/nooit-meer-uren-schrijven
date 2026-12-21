@@ -21,6 +21,10 @@ jobs:
       - run: python3 tests/check.py
       - run: python3 -m unittest discover -s tests -v
       - run: python3 scripts/build.py
+      - name: Controleer de fictieve urentool in Chrome
+        run: |
+          python3 -m pip install playwright==1.62.0
+          python3 tests/schermproef/controle.py
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: urenpakket

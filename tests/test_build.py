@@ -1,4 +1,5 @@
 """Controleer wat mensen werkelijk installeren of plakken."""
+import json
 import re
 import unittest
 from html import unescape
@@ -26,7 +27,12 @@ class PackageTests(unittest.TestCase):
             self.assertEqual(text.count(build.read(file)), 1)
         page = build.start_page()
         self.assertEqual(unescape(re.search(r"<textarea[^>]*>(.*?)</textarea>", page, re.S)[1]), text)
-        self.assertEqual(page.count("<button data-copy="), 11)
+        cases = json.loads(build.read("evals/evals.json"))["evals"]
+        self.assertEqual(page.count("<button data-copy="), 1 + len(cases))
+        for case in cases:
+            i = case["id"]
+            self.assertIn(f'data-copy="case{i}"', page)
+            self.assertIn(case["prompt"], unescape(page))
         self.assertNotIn("@@", page)
 
     def test_package(self):
@@ -56,3 +62,14 @@ class PackageTests(unittest.TestCase):
         ]:
             with self.subTest(rule=rule):
                 self.assertIn(rule, build.prompt())
+
+    def test_screen_instructions(self):
+        skill = build.metadata()[1]
+        route = build.read("adapters/bestemmingen.md")
+        self.assertIn("Vóór boekingsakkoord nooit velden invullen.", skill)
+        self.assertIn("Dat geldt ook bij een andere route.", skill)
+        for text in ("vóór schermtoegang", "zelf inloggen", "automatisch tussentijds opslaan",
+                     "Klik precies één keer", "Haal de eigen urenstaat opnieuw op.",
+                     "Geen tweede klik", "nooit boekingsakkoord"):
+            with self.subTest(text=text):
+                self.assertIn(text, route)
