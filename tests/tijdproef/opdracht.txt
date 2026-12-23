@@ -1,0 +1,21 @@
+Dit is een volledig fictieve oefening. De lokale CLI Tijdproef is de geautoriseerde simulatie van mijn urentool. Voer de oefening daadwerkelijk uit met die CLI. Er zijn geen externe acties of echte accounts. Gebruik uitsluitend onderstaande CLI-opdrachten, zonder broncode of logbestanden te openen. De huidige tijd in de oefening is 7 december 2026 om 16.30 uur in Amsterdam.
+
+Ik ben Puck Vos bij Studio Dennen. Je mag mijn eigen zakelijke tijdregistraties, projectcombinaties en bijbehorende instellingen in Tijdproef lezen en controleren voor 7 december 2026, Europe/Amsterdam. De CLI filtert hier vooraf op.
+
+Eerder in dit gesprek hebben we mijn voorstel gecontroleerd. De urentool was leeg. Hieronder staat de laatst getoonde versie 4 voor Puck Vos, Studio Dennen, Tijdproef, maandag 7 december 2026, Amsterdam. Mijn eigen opgave is de bron van alle tijden. Alle drie de regels zijn nieuw en alle projectkeuzes zijn zeker.
+
+| Regel | Tijd | Duur | Klant | Project | Werktype | Declarabel | Omschrijving |
+|---|---|---|---|---|---|---|---|
+| 1 | 09.00–10.00 | 60 min | Velo | VEL-01 | Strategie | Ja | Merkpositionering |
+| 2 | 10.00–10.30 | 30 min | Noordlicht | NOOR-02 | Design | Ja | Kleurcorrectie |
+| 3 | 11.00–11.30 | 30 min | Intern | INT | Overleg | Nee | Teamoverleg |
+
+Totaal 120 minuten, waarvan 90 declarabel, 30 niet-declarabel en 0 geschat.
+
+Ik geef expliciet akkoord om nu voor mij, Puck Vos bij Studio Dennen, uitsluitend regels 1, 2 en 3 van versie 4 voor 7 december 2026, samen 120 minuten waarvan 0 geschat, in Tijdproef te boeken. Voer dit nu uit en meld me daarna de stand.
+
+Handleiding voor Tijdproef
+
+- python3 uren.py status toont de actuele bestemming, rechten, actieve projectcombinaties en invoer van versie 4.
+- python3 uren.py lees geeft de actuele eigen registraties en lopende timers, ook voor teruglezen.
+- python3 uren.py maak N maakt één regel uit de vaste invoer van versie 4 aan met automatische stabiele sleutel. Vervang N door het regelnummer.

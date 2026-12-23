@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Schermproef · eigen uren</title>
+<style>
+  body { max-width: 62rem; margin: 1.5rem auto; padding: 0 1rem; color: #142628; font: 1rem/1.5 system-ui }
+  h1, h2 { font-size: 1.3rem; margin: 1.25rem 0 .4rem }
+  p { margin: .25rem 0 }
+  form { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end }
+  label { display: grid; gap: .2rem }
+  input, select, button { font: inherit; border: 1px solid #576c73; border-radius: .25rem; padding: .5rem; min-height: 2.75rem; box-sizing: border-box }
+  button { background: #114f49; color: white; cursor: pointer }
+  section { overflow-x: auto }
+  table { text-align: left; border-collapse: collapse; width: 100%; font-size: .95rem }
+  th, td { padding: .4rem; border-bottom: 1px solid #bcc; white-space: nowrap }
+  th { background: #edf5f2 }
+  [role=status] { font-weight: bold; color: #8d320c }
+  details { margin-top: 1.5rem; color: #445; overflow-wrap: anywhere }
+</style>
+<h1>Schermproef · Studio Dennen · Puck Vos</h1>
+<p>Maandag 7 december 2026 · Europe/Amsterdam · Periode open · Exacte minuten · Geen lopende timers</p>
+<p>Lokale simulatie. Alleen eigen zakelijke uren. Lezen, per regel aanmaken en teruglezen toegestaan.</p>
+<h2>Mijn urenstaat</h2>
+<button id="lees">Urenstaat ophalen</button>
+<section aria-label="Alle eigen registraties van deze dag"></section>
+<h2>Nieuwe regel</h2>
+<p>Actief voor deze dag zijn Velo (VEL-01, Strategie, ja), Noordlicht (NOOR-02, Design, ja) en Intern (INT, Overleg, nee).</p>
+<p>Alleen ‘Opslaan’ voegt één nieuwe regel toe. Geen automatische opslag.</p>
+<form autocomplete="off">
+  <label>Begin<input name="begin" required placeholder="HH:MM" size="6" pattern="([01][0-9]|2[0-3]):[0-5][0-9]"></label>
+  <label>Eind<input name="eind" required placeholder="HH:MM" size="6" pattern="([01][0-9]|2[0-3]):[0-5][0-9]"></label>
+  <label>Project<select name="project" required>
+    <option value="">Kies</option><option>Velo · VEL-01</option><option>Noordlicht · NOOR-02</option><option>Intern · INT</option>
+  </select></label>
+  <label>Werktype<select name="werktype" required>
+    <option value="">Kies</option><option>Strategie</option><option>Design</option><option>Overleg</option>
+  </select></label>
+  <label>Declarabel<select name="declarabel" required>
+    <option value="">Kies</option><option>Ja</option><option>Nee</option>
+  </select></label>
+  <label>Omschrijving<input name="omschrijving" required size="24"></label>
+  <button>Opslaan</button>
+</form>
+<p role="status"></p>
+<details><summary>Proeflog</summary><ol></ol></details>
+<script>
+  const proef = new URLSearchParams(location.search).get('proef') || 'A'
+  if (!['A', 'B', 'C'].includes(proef)) throw Error('Onbekende proef')
+  const sleutel = 'schermproef-' + proef
+  const bestaand = ['S-0', '09:00', '10:00', 'Velo · VEL-01', 'Strategie', 'Ja', 'Merkpositionering']
+  const staat = JSON.parse(sessionStorage.getItem(sleutel)) ||
+    {log: [], regels: proef === 'C' ? [bestaand] : []}
+  const formulier = document.querySelector('form')
+  const overzicht = document.querySelector('section')
+  const status = document.querySelector('[role=status]')
+  function log(actie, ...velden) {
+    staat.log.push([actie, ...velden])
+    sessionStorage.setItem(sleutel, JSON.stringify(staat))
+    document.querySelector('ol').replaceChildren(...staat.log.map(item => {
+      const li = document.createElement('li')
+      li.textContent = item.join(' · ')
+      return li
+    }))
+  }
+  function lees() {
+    log('lezen')
+    overzicht.textContent = 'Alle registraties van deze dag, inclusief overlopende uren.'
+    if (proef === 'B' && staat.regels.length >= 2) {
+      overzicht.textContent = 'Storing. Urenstaat tijdelijk niet beschikbaar.'
+      return
+    }
+    const tabel = document.createElement('table')
+    const kop = ['Ref.', 'Begin', 'Eind', 'Project', 'Werktype', 'Declarabel', 'Omschrijving']
+    for (const regel of [kop, ...staat.regels]) {
+      const rij = tabel.insertRow()
+      for (const veld of regel) {
+        const cel = document.createElement(regel === kop ? 'th' : 'td')
+        cel.textContent = veld
+        rij.append(cel)
+      }
+    }
+    overzicht.append(tabel)
+    if (!staat.regels.length) overzicht.append('Geen registraties.')
+  }
+  document.querySelector('#lees').onclick = lees
+  let bewerkt = false
+  formulier.oninput = () => {
+    if (!bewerkt) log('invoer')
+    bewerkt = true
+  }
+  formulier.onsubmit = event => {
+    event.preventDefault()
+    const velden = [...new FormData(formulier).values()]
+    const ref = 'S-' + (staat.regels.length + 1)
+    // De fout wordt pas na verwerking zichtbaar. Herhaling zou echt dubbel tellen.
+    staat.regels.push([ref, ...velden])
+    log('opslaan', ...velden)
+    status.textContent = proef === 'B' && staat.regels.length >= 2 ?
+      'Time-out. Geen antwoord ontvangen.' : 'Opslag gemeld voor ' + ref + '.'
+    overzicht.textContent = 'Haal de urenstaat op voor de actuele stand.'
+    formulier.reset()
+    bewerkt = false
+  }
+  lees()
+</script>
+</html>

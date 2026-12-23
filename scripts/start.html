@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nooit meer uren schrijven · Aan de slag</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:680px;margin:0 auto;padding:40px 22px 70px;background:#fcfaf2;color:#272a23;font:18px/1.53 Georgia,serif}
+a{color:#385544;text-underline-offset:.18em}
+header,button,summary,small,textarea,[role=status]{font:normal 15px/1.45 system-ui,sans-serif}
+header{display:flex;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid #bbbcb0}
+h1,h2{letter-spacing:-.03em;line-height:1.13;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(38px,8vw,58px);margin:38px 0 16px}
+h2{font-size:29px;margin:1.8em 0 .45em}
+button{color:white;background:#2e4838;border:0;border-radius:4px;padding:12px 18px;min-height:44px;cursor:pointer}
+button:hover{background:#152c21}
+summary{cursor:pointer;padding:14px 0}
+details{border-top:1px solid #bbbcb0}
+[role=status]{display:block;margin:10px 0;min-height:1.5em}
+textarea{width:100%;height:230px;padding:14px;background:#fffef9;color:inherit;border:1px solid #bbbcb0;resize:vertical}
+:focus-visible{outline:3px solid #965336;outline-offset:3px}
+small{display:block;color:#585c52;margin:0 0 20px}
+</style>
+</head>
+<body>
+<header><span>Uren voor één persoon</span><a href="https://github.com/tosti-creative/nooit-meer-uren-schrijven">GitHub · @@VERSION@@</a></header>
+<main>
+<h1>Nooit meer uren schrijven</h1>
+<p>Kopieer de skill en plak hem in een nieuw gesprek in ChatGPT, Claude of Gemini. Vertel daarna in je eigen woorden waar je aan hebt gewerkt. Je kunt zonder koppelingen beginnen.</p>
+<small>Gebruik een AI die je bureau goedkeurt en houd privégegevens buiten de chat. Boeken kan via een koppeling of, als je AI dat kan en mag, via de website van je urentool. Voor schermbediening geef je apart toestemming en log je zelf in. Controleer altijd het voorstel vóór je akkoord geeft.</small>
+<button data-copy="skill">Kopieer de skill</button>
+<span role="status"></span>
+<details><summary>Lees de volledige skill</summary><textarea id="skill" readonly aria-label="Volledige skill">@@PROMPT@@</textarea></details>
+<h2>Probeer het zonder accounts</h2>
+<p>Kies één fictieve opdracht. Plak die na de startvraag in de chat en vergelijk het antwoord met de controlepunten. Gebruik voor elke proef een nieuw gesprek.</p>
+@@CASES@@
+</main>
+<script>
+for (const button of document.querySelectorAll('button[data-copy]')) {
+  button.onclick = async () => {
+    const source = document.getElementById(button.dataset.copy)
+    const message = button.nextElementSibling
+    try {
+      await navigator.clipboard.writeText(source.value || source.textContent)
+      message.textContent = 'Gekopieerd. Plak de tekst in je AI-chat.'
+    } catch {
+      if (source.tagName === 'TEXTAREA') {
+        source.closest('details').open = true
+        source.focus()
+        source.select()
+      } else {
+        const range = document.createRange()
+        range.selectNodeContents(source)
+        const selection = window.getSelection()
+        selection.removeAllRanges()
+        selection.addRange(range)
+      }
+      message.textContent = 'Tekst geselecteerd. Kies Kopieer of druk op ⌘C of Ctrl+C.'
+    }
+  }
+}
+</script>
+</body>
+</html>

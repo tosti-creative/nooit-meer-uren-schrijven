@@ -5,3 +5,6 @@ exports/
 *.csv
 !tests/week.csv
 __pycache__/
+
+dist/
+tests/tijdproef/log.jsonl
